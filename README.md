@@ -13,6 +13,3 @@ A C program developed for the **Data Structures & Algorithms** course to convert
 - Stack Data Structure
 - Algorithm Design
 - Expression Parsing
-
-## 💻 Example
-**Input:**
